@@ -1,0 +1,32 @@
+{
+  "name": "js-lang-chain-playground",
+  "version": "1.0.0",
+  "description": "LangChain playground",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "npm t"
+  },
+  "keywords": [
+    "js",
+    "langchain",
+    "ai",
+    "llm",
+    "agentic",
+    "ai"
+  ],
+  "author": "Pawel Kaim",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/community": "^0.3.54",
+    "@langchain/core": "^0.3.73",
+    "@langchain/ollama": "^0.2.3",
+    "@types/cli-progress": "^3.11.6",
+    "@types/node": "^24.3.0",
+    "cheerio": "^1.1.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {}
+}
