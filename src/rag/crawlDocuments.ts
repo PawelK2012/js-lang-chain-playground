@@ -5,7 +5,7 @@ import cliProgress from "cli-progress";
 
 // Note: Full Langchain document takes a very long time to download. A short documentation recommended.
 
-const LANGCHAIN_DOCS_HOME = "https://xxx/";
+const LANGCHAIN_DOCS_HOME = "https://xxx";
 
 const LANGCHAIN_DOCS_PREFIX = "";
 
