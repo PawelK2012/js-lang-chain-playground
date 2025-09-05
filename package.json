@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "start": "node index.js",
+    "start:rag": "tsx src/rag/loadDocuments.ts",
     "test": "npm t"
   },
   "keywords": [
